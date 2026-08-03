@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FAFAF8;
+  color: #1F2933;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: #AFCFE8;
+  color: #FFFFFF;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #F2F4F5 0%, #FAFAF8 50%, #F2F4F5 100%);
+  background-size: 800px 100%;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #4A90E2;
+  outline-offset: 2px;
+}
