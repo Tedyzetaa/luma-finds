@@ -1,10 +1,9 @@
-# Aesthetic Finds Br
+# Luma Finds
 
-Vitrine digital de alta performance para exibir achados de decoração/estética
-e redirecionar o clique para a loja de origem. Construído a partir do
-briefing "Catálogo Elite" (Portfólio Teddy): frontend premium (padrão Apple),
-funil de conversão sem atrito (padrão Amazon) e um painel admin enxuto e
-seguro (padrão Google).
+Vitrine em inglês de planners imprimíveis, wall art, wallpaper e posters
+(printable planners, wall art, wallpaper & posters) para público internacional.
+Cada item redireciona o clique para a loja de origem (Payhip/Etsy).
+Pinterest: https://br.pinterest.com/lumafinds0171/
 
 ## Stack
 
@@ -21,8 +20,8 @@ seguro (padrão Google).
 
 1. Crie um projeto em [supabase.com](https://supabase.com) (gratuito).
 2. No **SQL Editor** do projeto, rode o conteúdo de `supabase/migration.sql`
-   — isso cria a tabela `products`, o bucket de imagens e já popula 6 itens
-   de exemplo.
+   — isso cria a tabela `products` e o bucket de imagens. O catálogo
+   começa vazio; os produtos entram pelo painel admin.
 3. Em **Project Settings → API**, copie a **Project URL** e a
    **service_role key**.
 
@@ -38,7 +37,7 @@ Acesse:
 - Painel admin: http://localhost:3000/admin/login
 
 **Login de desenvolvimento** (definido em `.env.example`):
-- E-mail: `admin@aestheticfinds.com.br`
+- E-mail: `admin@lumafinds.com`
 - Senha: `mudar123`
 
 ⚠️ Troque `ADMIN_EMAIL`, `ADMIN_PASSWORD_HASH` e `ADMIN_JWT_SECRET` antes de
@@ -92,9 +91,8 @@ para consistência:
 Tipografia: **Fraunces** (display, itálico editorial) + **Manrope** (corpo) +
 **IBM Plex Mono** (rótulos/dados no admin) — via `next/font/google`.
 
-Assinatura visual: selo dourado "Achado" que aparece no hover dos cards em
-destaque, reforçando o conceito de curadoria (referência ao portfólio antigo
-no Pinterest).
+Assinatura visual: selo dourado nos cards em destaque, reforçando o
+conceito de curadoria.
 
 ## Funcionalidades por área
 

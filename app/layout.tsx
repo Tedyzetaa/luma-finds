@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Luma Finds",
-  description: "Modern editorial storefront for curated home and lifestyle finds."
+  description: "Printable planners, wall art, wallpaper and posters, curated by Luma Finds."
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

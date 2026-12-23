@@ -6,13 +6,13 @@ export default function Footer() {
           <div>
             <p className="font-display text-lg italic text-ink">Luma Finds</p>
             <p className="mt-2 max-w-sm text-sm text-inkmuted">
-              Carefully curated home and lifestyle products with a clean editorial
-              feeling — each click takes you straight to the partner store.
+              Printable planners, wall art, wallpaper and posters — each click takes
+              you straight to the shop.
             </p>
           </div>
           <div className="text-sm text-inkmuted">
             <p className="font-body font-medium text-ink">Editorial showcase</p>
-            <p className="mt-2">Digital storefront · Curated catalog</p>
+            <p className="mt-2">Printable Planners · Wall Art · Wallpaper · Posters</p>
           </div>
         </div>
         <p className="mt-10 text-xs text-inkmuted/70">

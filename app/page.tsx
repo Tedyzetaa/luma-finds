@@ -53,13 +53,13 @@ export default function HomePage() {
               Luma Finds editorial
             </p>
             <h1 className="mt-4 font-display text-4xl italic leading-[1.1] text-ink md:text-6xl">
-              Curated pieces,
+              Beautiful finds,
               <br />
-              <span className="not-italic text-cta">picked with intention.</span>
+              <span className="not-italic text-cta">curated with intention.</span>
             </h1>
             <p className="mt-6 max-w-md text-base text-inkmuted">
-              A polished showcase of decor, lighting, and tactile essentials —
-              every item leads you directly to the source store, without the noise.
+              Printable planners, wall art, wallpaper and posters — every item leads
+              you directly to the shop, without the noise.
             </p>
             <a
               href="#colecao"

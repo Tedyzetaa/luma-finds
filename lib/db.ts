@@ -12,10 +12,13 @@ type ProductRow = {
   titulo: string;
   descricao: string;
   categoria: string;
-  preco_exibicao: string;
-  imagem: string;
-  imagens: string[] | null;
-  link_redirecionamento: string;
+  preco_exibicao?: string | null;
+  preco?: number | string | null;
+  imagem?: string | null;
+  imagem_url?: string | null;
+  imagens?: string[] | null;
+  link_redirecionamento?: string | null;
+  link_afiliado?: string | null;
   destaque: boolean;
   ativo: boolean;
   criado_em: string;
@@ -28,10 +31,12 @@ function fromRow(row: ProductRow): Product {
     titulo: row.titulo,
     descricao: row.descricao,
     categoria: row.categoria,
-    precoExibicao: row.preco_exibicao,
-    imagem: row.imagem,
+    precoExibicao:
+      row.preco_exibicao ||
+      (row.preco != null && row.preco !== "" ? `$${Number(row.preco).toFixed(2)}` : ""),
+    imagem: row.imagem || row.imagem_url || "",
     imagens: row.imagens || [],
-    linkRedirecionamento: row.link_redirecionamento,
+    linkRedirecionamento: row.link_redirecionamento || row.link_afiliado || "",
     destaque: row.destaque,
     ativo: row.ativo,
     criadoEm: row.criado_em,
@@ -44,11 +49,13 @@ function toRow(input: Partial<ProductInput>): Record<string, unknown> {
   if (input.titulo !== undefined) row.titulo = input.titulo;
   if (input.descricao !== undefined) row.descricao = input.descricao;
   if (input.categoria !== undefined) row.categoria = input.categoria;
-  if (input.precoExibicao !== undefined) row.preco_exibicao = input.precoExibicao;
-  if (input.imagem !== undefined) row.imagem = input.imagem;
-  if (input.imagens !== undefined) row.imagens = input.imagens;
+  if (input.precoExibicao !== undefined) {
+    const preco = Number(String(input.precoExibicao).replace(/[^0-9.]/g, ""));
+    row.preco = Number.isFinite(preco) && preco > 0 ? preco : null;
+  }
+  if (input.imagem !== undefined) row.imagem_url = input.imagem;
   if (input.linkRedirecionamento !== undefined)
-    row.link_redirecionamento = input.linkRedirecionamento;
+    row.link_afiliado = input.linkRedirecionamento;
   if (input.destaque !== undefined) row.destaque = input.destaque;
   if (input.ativo !== undefined) row.ativo = input.ativo;
   return row;

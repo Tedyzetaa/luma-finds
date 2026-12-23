@@ -5,12 +5,10 @@ import { useRouter } from "next/navigation";
 import { Product, ProductInput } from "@/lib/types";
 
 const CATEGORIAS_SUGERIDAS = [
-  "Setup e Gadgets",
-  "Presentes Criativos",
-  "Decoração para Quarto",
-  "Decoração para Sala",
-  "Utilidades para Casa ✨",
-  "Mamãe e Bebê"
+  "Printable Planners",
+  "Wall Art",
+  "Wallpaper",
+  "Posters"
 ];
 
 export default function ProductForm({
@@ -32,7 +30,7 @@ export default function ProductForm({
   const [form, setForm] = useState<ProductInput>({
     titulo: produto?.titulo || "",
     descricao: produto?.descricao || "",
-    categoria: produto?.categoria || "Setup e Gadgets",
+    categoria: produto?.categoria || "Wall Art",
     precoExibicao: produto?.precoExibicao || "",
     imagem: produto?.imagem || "",
     imagens: produto?.imagens || [],

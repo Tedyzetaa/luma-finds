@@ -39,7 +39,7 @@ export default function SearchBar({
           value={q}
           onChange={(e) => setQ(e.target.value)}
           type="text"
-          placeholder="Search finds: vase, lamp, throw..."
+          placeholder="Search finds: planner, wall art, wallpaper, poster..."
           className="focus-ring w-full rounded-full border border-line bg-white py-3 pl-11 pr-4 font-body text-sm text-ink placeholder:text-inkmuted/70"
         />
       </div>
