@@ -97,6 +97,44 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* E-book em destaque */}
+      <section id="ebook-receitas" className="border-b border-line bg-white">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-[320px,1fr] md:px-8">
+          <div className="mx-auto w-full max-w-[320px] overflow-hidden rounded-card shadow-card">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/produtos/100-receitas-capa.svg"
+              alt="Capa do e-book E Agora, o Que Vou Comer? 100 Receitas Nutritivas para o Pós-Treino"
+              className="h-auto w-full"
+            />
+          </div>
+          <div>
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-textmuted">
+              E-book LumaFinds Criações
+            </p>
+            <h2 className="mt-3 font-display text-3xl leading-tight text-ink md:text-4xl">
+              E Agora, o Que Vou Comer? 100 Receitas Nutritivas para o Pós-Treino
+            </h2>
+            <p className="mt-4 max-w-xl text-base text-inkmuted">
+              Terminou o treino e bateu a dúvida do que comer? São 100 receitas
+              práticas, cada uma com ingredientes, modo de preparo e os
+              benefícios nutricionais explicados de forma simples. Sua
+              alimentação não precisa ser sem graça.
+            </p>
+            {/* TODO: trocar "#" pelo link da página de checkout quando a Clara enviar preço e link */}
+            <a
+              href="#"
+              className="focus-ring mt-6 inline-flex items-center gap-2 rounded-full bg-cta px-6 py-3 font-body text-sm font-semibold text-buttonText transition hover:bg-greendark"
+            >
+              Quero o meu
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Coleção */}
       <section id="colecao" className="mx-auto max-w-6xl px-5 py-14 md:px-8">
         <div id="categorias" className="mb-8">
