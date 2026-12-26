@@ -121,9 +121,8 @@ export default function HomePage() {
               benefícios nutricionais explicados de forma simples. Sua
               alimentação não precisa ser sem graça.
             </p>
-            {/* TODO: trocar "#" pelo link da página de checkout quando a Clara enviar preço e link */}
             <a
-              href="#"
+              href="https://100-receitas-clarinha.vercel.app"
               className="focus-ring mt-6 inline-flex items-center gap-2 rounded-full bg-cta px-6 py-3 font-body text-sm font-semibold text-buttonText transition hover:bg-greendark"
             >
               Quero o meu
